@@ -1,0 +1,5 @@
+tupla = (1,2,3)
+tupla = ("um", 2, "três", True, 4.5 , "cinco", False)
+print(tupla)
+print(tupla[2:5])
+tupla,remove(2)
